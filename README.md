@@ -1,6 +1,6 @@
 # Sentinel
 
-[![CI](https://github.com/faressjebali/sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/faressjebali/sentinel/actions/workflows/ci.yml)
+[![CI](https://github.com/fares-jebali/sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/fares-jebali/sentinel/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 
 **Sentinel flags risky users in ERP activity logs by fusing an Isolation Forest, an LSTM autoencoder and 10 segregation-of-duties (SoD) rules into one 0-100 risk score, shown in a Streamlit dashboard.**
